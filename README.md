@@ -18,7 +18,7 @@ ToDo is a simple and intuitive task management application built with Python and
 ### 🚀 Installation
 
 ```bash
-git clone [YOUR_REPOSITORY_URL](https://github.com/Tanmay-Yewale25/To-Do-App)
+git clone (https://github.com/Tanmay-Yewale25/To-Do-App)
 cd ToDo
 pip install -r requirements.txt
 flet run src/main.py
